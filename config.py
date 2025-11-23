@@ -1,0 +1,16 @@
+import os
+
+BASE_DIR = os.path.dirname(__file__)
+DATA_DIR = r"D:\datasets\notMNIST_large_split"
+
+IMG_SIZE = 28
+BATCH_SIZE = 256
+NUM_CLASSES = 10
+SEED = 42
+
+EPOCHS_STAGE1 = 12
+EPOCHS_STAGE2 = 12
+EPOCHS_STAGE3 = 15
+EPOCHS_FINAL = 30
+
+MAX_EVALS = 60
